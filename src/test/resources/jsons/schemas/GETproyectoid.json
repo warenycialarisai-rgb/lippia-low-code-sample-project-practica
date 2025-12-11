@@ -1,0 +1,100 @@
+{
+  "instance": {
+    "$schema": "http://json-schema.org/draft-06/schema#",
+    "$ref": "#/definitions/Project",
+    "definitions": {
+      "Project": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "color": {
+            "type": "string"
+          },
+          "duration": {
+            "type": "string"
+          },
+          "id": {
+            "type": "string"
+          },
+          "memberships": {
+            "type": "array",
+            "items": {
+              "$ref": "#/definitions/Membership"
+            }
+          },
+          "name": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          },
+          "public": {
+            "type": "boolean"
+          },
+          "workspaceId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "color",
+          "duration",
+          "id",
+          "memberships",
+          "name",
+          "note",
+          "public",
+          "workspaceId"
+        ],
+        "title": "Project"
+      },
+      "Membership": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "costRate": {
+            "$ref": "#/definitions/Rate"
+          },
+          "hourlyRate": {
+            "$ref": "#/definitions/Rate"
+          },
+          "membershipStatus": {
+            "type": "string"
+          },
+          "membershipType": {
+            "type": "string"
+          },
+          "targetId": {
+            "type": "string"
+          },
+          "userId": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "membershipStatus",
+          "membershipType",
+          "targetId",
+          "userId"
+        ],
+        "title": "Membership"
+      },
+      "Rate": {
+        "type": "object",
+        "additionalProperties": true,
+        "properties": {
+          "amount": {
+            "type": "integer"
+          },
+          "currency": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "amount",
+          "currency"
+        ],
+        "title": "Rate"
+      }
+    }
+  }
+}
