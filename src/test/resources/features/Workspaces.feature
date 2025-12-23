@@ -1,5 +1,5 @@
+@Regression @Workspace
 Feature: get workspaces
-
 
   Background:
     Given header Content-Type = application/json
@@ -11,5 +11,4 @@ Feature: get workspaces
     And endpoint v1/workspaces
     When execute method GET
     Then the status code should be 200
-    * print response
     * define workspaceId = $.[0].id

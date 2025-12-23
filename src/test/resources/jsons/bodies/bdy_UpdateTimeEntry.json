@@ -1,0 +1,8 @@
+{
+  "billable": true,
+  "description": "This is a sample time entry description.",
+  "end": "2021-01-01T00:00:00Z",
+  "projectId": "6942e755a8d5a91ea3f9c08e",
+  "start": "2020-01-01T00:00:00Z",
+  "type": "REGULAR"
+}
